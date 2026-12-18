@@ -1,6 +1,6 @@
 {
 	"name": "copy-as-markdown-link",
-	"version": "0.1.0",
+	"version": "0.2.0",
 	"description": "Copy notes as Markdown links with an obsidian:// URL.",
 	"main": "main.js",
 	"type": "module",

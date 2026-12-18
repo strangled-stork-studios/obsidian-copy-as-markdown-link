@@ -1,7 +1,7 @@
 {
 	"id": "copy-as-markdown-link",
 	"name": "Copy as Markdown link",
-	"version": "0.1.0",
+	"version": "0.2.0",
 	"minAppVersion": "1.4.10",
 	"description": "Copy notes as Markdown links that open them from other vaults and apps.",
 	"author": "Strangled Stork Studios",

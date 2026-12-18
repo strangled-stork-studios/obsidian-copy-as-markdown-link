@@ -16,6 +16,7 @@ as link text.
 |---|---|
 | Right-click a file → *Copy path* → **Markdown link** | one link |
 | Select several files in the file explorer, right-click → **Copy as Markdown links** | one link per line; folders in the selection are skipped |
+| In [Notebook Navigator](https://github.com/johansan/notebook-navigator): right-click a note → **Copy as Markdown link**, or several selected notes → **Copy as Markdown links** | one link, or one per line |
 | Command palette → **Copy link to current note** | a link to the active note |
 
 A notice confirms the copy, or names the clipboard error.
