@@ -10,6 +10,8 @@ opens the note from another vault or from any app that renders Markdown:
 Obsidian's own *Copy path → Copy Obsidian URL* gives the bare URL; this plugin adds the note name
 as link text.
 
+Works in Obsidian's file explorer and in [Notebook Navigator](https://github.com/johansan/notebook-navigator).
+
 ## Usage
 
 | Where | What you get |
@@ -36,10 +38,6 @@ the file explorer.
 
 In Obsidian: *Settings → Community plugins → Browse*, search for "Copy as Markdown link", install
 and enable it.
-
-Before a version is listed there: install the
-[BRAT](https://github.com/TfTHacker/obsidian42-brat) plugin, choose *Add beta plugin* and enter this
-repository's URL.
 
 ## Bugs and ideas
 
